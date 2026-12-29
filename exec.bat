@@ -1,1 +1,1 @@
-start "build/math.exe"
+start "build/prj.exe"

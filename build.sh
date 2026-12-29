@@ -2,4 +2,6 @@
 
 cmake --build build "$@" || exit $?
 
-cp -f "build/math" .
+cp -f "build/prj.exe" "."
+
+echo "prj.exe built"

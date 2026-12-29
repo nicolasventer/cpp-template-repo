@@ -71,7 +71,10 @@ cd <your-repo>
 
 ### Build the project:
 
+_Change `.bat` to `.sh` for Linux._
+
 ```bash
+./init.bat
 ./build.bat
 ```
 

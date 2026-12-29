@@ -18,11 +18,11 @@ Diagnostics:
   Includes:
     IgnoreHeader: ["bits/.*"]
 InlayHints:
-  Enabled: Yes
-  ParameterNames: Yes
-  DeducedTypes: Yes
+  Enabled: true
+  ParameterNames: true
+  DeducedTypes: true
 Hover:
-  ShowAKA: Yes
+  ShowAKA: true
 ---
 If:
   PathMatch: .*\.(c|h)$
